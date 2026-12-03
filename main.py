@@ -126,7 +126,6 @@ email = os.getenv('LINKEDIN_EMAIL')
 password = os.getenv('LINKEDIN_PASSWORD')
 chrome_options = Options()
 chrome_options.add_argument("--headless=new")
-chrome_options.add_argument("--load-extension={0}".format("./capsolver_extension"))
 
 def generate_response(data):
     company_name = data['companyName']
